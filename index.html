@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RevvCare Global | Premium Vehicle Booking & Advanced AI Diagnostics</title>
+  <meta name="description" content="Experience premium global car service and booking. Features advanced AI-based symptom scanner, genuine OEM parts checklist, and certified mechanics for global and Indian brands.">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dynamic Animated Background Grid -->
+  <div class="bg-grid"></div>
+  <div class="bg-radial"></div>
+
+  <!-- Header Section -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-gauge-high"></i></div>
+        <span>Revv</span>Care
+      </a>
+      
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#" class="nav-link">Home</a></li>
+        <li><a href="#parts" class="nav-link">OES Parts</a></li>
+        <li><a href="#diagnostics" class="nav-link">AI Diagnostic Scan</a></li>
+        <li><a href="#showcase" class="nav-link">Showcase</a></li>
+        <li><a href="#booking" class="nav-link">Smart Booking</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+      
+      <a href="#booking" class="nav-cta">Book Now</a>
+      
+      <div class="menu-toggle" id="menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <i class="fa-solid fa-microchip"></i> Next-Gen Auto Diagnostics & Servicing
+          </div>
+          <h1 class="hero-title gradient-text">
+            Precision Servicing. <br>
+            Smart Diagnostics. <br>
+            Global Standards.
+          </h1>
+          <p class="hero-desc">
+            RevvCare combines advanced telemetry diagnosis with genuine OEM parts. We service everything from domestic Indian SUVs to German precision sedans, Japanese hybrids, and American EVs.
+          </p>
+          <div class="hero-btns">
+            <a href="#diagnostics" class="btn-primary">Scan Symptoms <i class="fa-solid fa-qrcode"></i></a>
+            <a href="#booking" class="btn-secondary">Auto Booking</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>24k+</h3>
+              <p>Cars Serviced</p>
+            </div>
+            <div class="stat-item">
+              <h3>4.9★</h3>
+              <p>User Rating</p>
+            </div>
+            <div class="stat-item">
+              <h3>150+</h3>
+              <p>OEM Catalog Parts</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-media">
+          <div class="media-wrapper">
+            <img src="./assets/images/hero.jpg" alt="Tata Safari SUV serviced inside a glowing high-tech garage in India" class="hero-image">
+            <div class="media-badge">
+              <div class="badge-pulse"></div>
+              <div class="badge-text">
+                Live Workshop Cam Online
+                <span>Watch your vehicle diagnostic scan live</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Packages</span>
+          <h2 class="section-title">Specialist Service Modules</h2>
+          <p class="section-desc">Choose from our popular curated service modules. Click any package to initialize the instant booking workflow with that package pre-selected.</p>
+        </div>
+        
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card" data-package-id="general">
+            <div class="service-icon-box"><i class="fa-solid fa-oil-can"></i></div>
+            <h3>Periodic Maintenance</h3>
+            <p>Recommended every 10,000 km. Complete engine oil swap, oil filter replacement, fluid top-ups, and a 40-point health checkup.</p>
+            <div class="service-features">
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Mobil/Shell Synthetic Engine Oil</div>
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Filter & Spark Plug Clean</div>
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Car Wash & Interior Vacuum</div>
+            </div>
+            <div class="service-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-value">₹2,999</span>
+            </div>
+            <button class="btn-card select-package-btn" data-package="general">Select & Customize</button>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="service-card" data-package-id="wash">
+            <div class="service-icon-box"><i class="fa-solid fa-circle-nodes"></i></div>
+            <h3>Deep Car Spa & Detailing</h3>
+            <p>Complete structural detailing, pressure foam wash, alloy polishing, dashboard dressing, interior sanitization, and wax coat protection.</p>
+            <div class="service-features">
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> 3M Snow Foam Exterior Wash</div>
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Complete Interior Dry Cleaning</div>
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Machine Wax Buffing</div>
+            </div>
+            <div class="service-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-value">₹999</span>
+            </div>
+            <button class="btn-card select-package-btn" data-package="wash">Select & Customize</button>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="service-card" data-package-id="denting">
+            <div class="service-icon-box"><i class="fa-solid fa-spray-can"></i></div>
+            <h3>Denting & Painting</h3>
+            <p>Remove scratches, scuffs, and door dings. Grade-A DuPont paints and high-temp paint booth finishing for factory color-match guarantee.</p>
+            <div class="service-features">
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Premium DuPont Paints</div>
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> Panel Alignment & Dent Removal</div>
+              <div class="service-feature-item"><i class="fa-solid fa-circle-check"></i> 2-Year Color Fade Warranty</div>
+            </div>
+            <div class="service-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-value">₹3,999</span>
+            </div>
+            <button class="btn-card select-package-btn" data-package="denting">Select & Customize</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Serviced Parts Catalog Section -->
+    <section class="section parts-section" id="parts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">OEM Catalog</span>
+          <h2 class="section-title">Genuine Serviced Components</h2>
+          <p class="section-desc">We replace worn components with 100% certified OES parts. Below are the core segments inspected and serviced in our hubs.</p>
+        </div>
+        
+        <div class="parts-grid">
+          <!-- Part 1 -->
+          <div class="part-card">
+            <div class="part-icon"><i class="fa-solid fa-circle-notch"></i></div>
+            <div class="part-info">
+              <h3>Brake Pads & Rotors</h3>
+              <p>Premium Brembo ceramic pads, designed for maximum stopping power and zero squeaks.</p>
+              <div class="part-meta">
+                <span>Warranty: 1 Year</span>
+                <span>Type: Brembo OES</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Part 2 -->
+          <div class="part-card">
+            <div class="part-icon"><i class="fa-solid fa-filter"></i></div>
+            <div class="part-info">
+              <h3>Filters (Oil, Air & Cabin)</h3>
+              <p>Activated carbon cabin filters and synthetic oil filter capsules from Bosch & 3M.</p>
+              <div class="part-meta">
+                <span>Filters: 10,000 km</span>
+                <span>Brands: Bosch, 3M</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Part 3 -->
+          <div class="part-card">
+            <div class="part-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div class="part-info">
+              <h3>Spark Plugs & Coils</h3>
+              <p>NGK Iridium spark plugs offering rapid ignition, smooth idle, and higher fuel efficiency.</p>
+              <div class="part-meta">
+                <span>Lifespan: 40k km</span>
+                <span>Standard: Iridium</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Part 4 -->
+          <div class="part-card">
+            <div class="part-icon"><i class="fa-solid fa-car-battery"></i></div>
+            <div class="part-info">
+              <h3>Batteries & Drivetrains</h3>
+              <p>Maintenance-free batteries from Exide/Amaron with up to 72 months manufacturer warranty.</p>
+              <div class="part-meta">
+                <span>Warranty: 4-6 Years</span>
+                <span>Type: AGM Sealed</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Part 5 -->
+          <div class="part-card">
+            <div class="part-icon"><i class="fa-solid fa-gears"></i></div>
+            <div class="part-info">
+              <h3>Suspension & Bushings</h3>
+              <p>Gabriel gas-charged shock absorbers, rubber strut mounts, and link rods for plush rides.</p>
+              <div class="part-meta">
+                <span>Inspection: 20k km</span>
+                <span>Brand: Gabriel OES</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Part 6 -->
+          <div class="part-card">
+            <div class="part-icon"><i class="fa-solid fa-windshield"></i></div>
+            <div class="part-info">
+              <h3>Wiper Blades & Belts</h3>
+              <p>Bosch ClearAdvantage graphite-coated aerodynamic wiper blades and heavy duty drive belts.</p>
+              <div class="part-meta">
+                <span>Durability: All-weather</span>
+                <span>Brand: Bosch</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advanced Tech: AI Diagnostics Symptom Scanner Section -->
+    <section class="section" id="diagnostics">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">AI Technology</span>
+          <h2 class="section-title">Automated Symptom Diagnostic Scanner</h2>
+          <p class="section-desc">Select what you are experiencing with your vehicle. Our virtual scanner will diagnose the fault and recommend the repair module instantly.</p>
+        </div>
+        
+        <div class="diagnostic-container">
+          <!-- Symptom Picker Panel -->
+          <div class="symptom-panel">
+            <h3>Select Vehicle Symptoms:</h3>
+            <div class="symptom-list">
+              <div class="symptom-item" data-symptom="brakes">
+                <i class="fa-solid fa-radiation"></i>
+                <div class="symptom-text">
+                  <h4>Squeaking/Spongy Brakes</h4>
+                  <p>Metallic grinding noise or vehicle pulling to side during braking.</p>
+                </div>
+              </div>
+              
+              <div class="symptom-item" data-symptom="engine">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <div class="symptom-text">
+                  <h4>Engine Overheating / Rattle</h4>
+                  <p>Temp needle rising, clicking noises, or rough idling vibrations.</p>
+                </div>
+              </div>
+              
+              <div class="symptom-item" data-symptom="cooling">
+                <i class="fa-solid fa-snowflake"></i>
+                <div class="symptom-text">
+                  <h4>Low AC Cooling / Bad Smell</h4>
+                  <p>Air blowing from vents is warm or has a damp, musty odor.</p>
+                </div>
+              </div>
+              
+              <div class="symptom-item" data-symptom="steering">
+                <i class="fa-solid fa-dharmachakra"></i>
+                <div class="symptom-text">
+                  <h4>Steering Pull / Tyre Wear</h4>
+                  <p>Steering wheel vibrates, car pulls, or uneven tyre tread wear.</p>
+                </div>
+              </div>
+              
+              <div class="symptom-item" data-symptom="detailing">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <div class="symptom-text">
+                  <h4>Paint Scratches & Swirls</h4>
+                  <p>Dull exterior paint, visible scuffs, door dings, or dust layers.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Holographic Scan Results Viewer -->
+          <div class="scanner-console">
+            <div class="console-header">
+              <div class="console-dot green"></div>
+              <div class="console-dot yellow"></div>
+              <div class="console-dot red"></div>
+              <span>REVV_DIAGNOSTICS_V2.0</span>
+            </div>
+            
+            <div class="console-body">
+              <!-- Animated wireframe car container -->
+              <div class="wireframe-container" id="wireframe-car-box">
+                <div class="scanning-beam" id="scan-beam"></div>
+                <div class="car-chassis-svg"><i class="fa-solid fa-car-burst"></i></div>
+                <div class="scanner-status" id="scan-status-text">INITIAL DIAGNOSIS READY</div>
+              </div>
+              
+              <div class="diagnostic-details" id="diag-results-box">
+                <div class="results-placeholder">
+                  <i class="fa-solid fa-fingerprint"></i>
+                  <p>Select a symptom on the left to initialize scanner telemetries.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expanded 12-Image Showcase Grid -->
+    <section class="section gallery-section" id="showcase">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Showcase</span>
+          <h2 class="section-title">Serviced Fleet & Workshop Operations</h2>
+          <p class="section-desc">Inspect actual maintenance and detailing procedures conducted across our high-tech hubs globally.</p>
+        </div>
+        
+        <div class="grid-showcase">
+          <!-- Card 1 -->
+          <div class="grid-card">
+            <img src="./assets/images/hero.jpg" alt="Tata Safari SUV serviced inside a high-tech garage" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">India</span>
+              <h3>Tata Safari XZA+</h3>
+              <p>General oil checkup & calibration.</p>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="grid-card">
+            <img src="./assets/images/maintenance.jpg" alt="Maruti Swift mechanical servicing" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">Japan</span>
+              <h3>Maruti Suzuki Swift</h3>
+              <p>Authorized scheduled engine tuning.</p>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="grid-card">
+            <img src="./assets/images/spa.jpg" alt="Mahindra Thar SUV wash" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">India</span>
+              <h3>Mahindra Thar 4WD</h3>
+              <p>Extreme foam spa & underbody wash.</p>
+            </div>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="grid-card">
+            <img src="./assets/images/bmw_alignment.jpg" alt="BMW 3-series wheel alignment" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">Germany</span>
+              <h3>BMW 3-Series</h3>
+              <p>Laser wheel alignment & steering trim.</p>
+            </div>
+          </div>
+          
+          <!-- Card 5 -->
+          <div class="grid-card">
+            <img src="./assets/images/mercedes_detailing.jpg" alt="Mercedes Benz detailing" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">Germany</span>
+              <h3>Mercedes-Benz E-Class</h3>
+              <p>Machine polish and ceramic paint coating.</p>
+            </div>
+          </div>
+          
+          <!-- Card 6 -->
+          <div class="grid-card">
+            <img src="./assets/images/toyota_tyres.jpg" alt="Toyota Fortuner tyres change" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">Japan</span>
+              <h3>Toyota Fortuner</h3>
+              <p>Michelin tyre replacements & balance.</p>
+            </div>
+          </div>
+          
+          <!-- Card 7 -->
+          <div class="grid-card">
+            <img src="./assets/images/audi_diagnostics.jpg" alt="Audi diagnostics scan" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">Germany</span>
+              <h3>Audi Q7 Quattro</h3>
+              <p>OBD-II telemetry diagnostics analysis.</p>
+            </div>
+          </div>
+          
+          <!-- Card 8 -->
+          <div class="grid-card">
+            <img src="./assets/images/honda_brakes.jpg" alt="Honda City brakes service" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">Japan</span>
+              <h3>Honda City i-VTEC</h3>
+              <p>Brake pad overhaul & rotor polishing.</p>
+            </div>
+          </div>
+          
+          <!-- Card 9 -->
+          <div class="grid-card">
+            <img src="./assets/images/hyundai_oil.jpg" alt="Hyundai oil filter change" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">South Korea</span>
+              <h3>Hyundai Creta</h3>
+              <p>Engine synthetic oil & filter replacement.</p>
+            </div>
+          </div>
+          
+          <!-- Card 10 -->
+          <div class="grid-card">
+            <img src="./assets/images/ford_exhaust.jpg" alt="Ford Mustang custom exhaust" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">USA</span>
+              <h3>Ford Mustang GT</h3>
+              <p>Exhaust system modification & welding.</p>
+            </div>
+          </div>
+          
+          <!-- Card 11 -->
+          <div class="grid-card">
+            <img src="./assets/images/tesla_battery.jpg" alt="Tesla battery service" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">USA</span>
+              <h3>Tesla Model 3 Dual Motor</h3>
+              <p>EV high-voltage battery cell checkup.</p>
+            </div>
+          </div>
+          
+          <!-- Card 12 -->
+          <div class="grid-card">
+            <img src="./assets/images/jeep_ac.jpg" alt="Jeep AC filter service" class="grid-img">
+            <div class="grid-card-overlay">
+              <span class="grid-badge">USA</span>
+              <h3>Jeep Compass</h3>
+              <p>Climate control system diagnostic scan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Booking Engine & Cost Calculator -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Engine</span>
+          <h2 class="section-title">Real-time Booking Calculator</h2>
+          <p class="section-desc">Configure your vehicle service booking. Watch prices update in real-time based on selected modules.</p>
+        </div>
+        
+        <div class="booking-layout">
+          <!-- Interactive Wizard Card -->
+          <div class="booking-card" id="booking-wizard">
+            
+            <!-- Step Indicators -->
+            <div class="step-indicator">
+              <div class="step-line-active" id="step-progress-line"></div>
+              <div class="step active" data-step="1">1</div>
+              <div class="step" data-step="2">2</div>
+              <div class="step" data-step="3">3</div>
+              <div class="step" data-step="4">4</div>
+            </div>
+            
+            <form id="booking-form" onsubmit="event.preventDefault();">
+              
+              <!-- STEP 1: Select Brand and Model (with Global Country Tabs) -->
+              <div class="booking-step-content active" data-step="1">
+                <h3 class="step-title">Select Vehicle Origin</h3>
+                
+                <div class="country-tabs">
+                  <button type="button" class="country-tab active" data-country="india">India</button>
+                  <button type="button" class="country-tab" data-country="germany">Germany</button>
+                  <button type="button" class="country-tab" data-country="japan">Japan</button>
+                  <button type="button" class="country-tab" data-country="usa">USA</button>
+                  <button type="button" class="country-tab" data-country="korea">South Korea</button>
+                </div>
+                
+                <div class="brand-grid" id="brand-container">
+                  <!-- Loaded dynamically by JS depending on selected Country Tab -->
+                </div>
+                
+                <div class="model-section" id="model-section-wrapper">
+                  <h4 style="margin-bottom: 16px; color: var(--text-muted);">Choose Model:</h4>
+                  <div class="model-grid" id="model-container">
+                    <!-- Loaded dynamically via JS -->
+                  </div>
+                </div>
+              </div>
+              
+              <!-- STEP 2: Service Selection -->
+              <div class="booking-step-content" data-step="2">
+                <h3 class="step-title">Select Services</h3>
+                <div class="service-options-list">
+                  
+                  <div class="service-option-item" data-service="general" data-price="2999">
+                    <div class="option-left">
+                      <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                      <div class="option-details">
+                        <h4>General Service & Fluid Flush</h4>
+                        <p>Oil change, air filter swap, 40-point diagnostics scan.</p>
+                      </div>
+                    </div>
+                    <div class="option-price">₹2,999</div>
+                  </div>
+                  
+                  <div class="service-option-item" data-service="ac" data-price="1499">
+                    <div class="option-left">
+                      <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                      <div class="option-details">
+                        <h4>AC & Heater Servicing</h4>
+                        <p>Cabin filter clean, refrigerant levels check, vent sanitization.</p>
+                      </div>
+                    </div>
+                    <div class="option-price">₹1,499</div>
+                  </div>
+                  
+                  <div class="service-option-item" data-service="wash" data-price="999">
+                    <div class="option-left">
+                      <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                      <div class="option-details">
+                        <h4>3M Foam Exterior Wash & Polish</h4>
+                        <p>Foam bath, vacuum clean, machine tire & dash dress.</p>
+                      </div>
+                    </div>
+                    <div class="option-price">₹999</div>
+                  </div>
+                  
+                  <div class="service-option-item" data-service="denting" data-price="3999">
+                    <div class="option-left">
+                      <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                      <div class="option-details">
+                        <h4>Denting & Painting (Single Panel)</h4>
+                        <p>Dent pull, scratch repair, paint matching booth.</p>
+                      </div>
+                    </div>
+                    <div class="option-price">₹3,999</div>
+                  </div>
+                  
+                  <div class="service-option-item" data-service="brakes" data-price="1999">
+                    <div class="option-left">
+                      <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                      <div class="option-details">
+                        <h4>Brake Overhaul & Calibration</h4>
+                        <p>Brake pads check, disc polishing, brake fluid bleed.</p>
+                      </div>
+                    </div>
+                    <div class="option-price">₹1,999</div>
+                  </div>
+                  
+                  <div class="service-option-item" data-service="alignment" data-price="1299">
+                    <div class="option-left">
+                      <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                      <div class="option-details">
+                        <h4>Wheel Alignment & Balancing</h4>
+                        <p>Laser toe/camber trim, tyre rotate, weight balancing.</p>
+                      </div>
+                    </div>
+                    <div class="option-price">₹1,299</div>
+                  </div>
+                  
+                </div>
+              </div>
+              
+              <!-- STEP 3: Date and Time Schedule -->
+              <div class="booking-step-content" data-step="3">
+                <h3 class="step-title">Select Date & Time</h3>
+                <div class="datetime-container">
+                  <!-- Custom Calendar Picker -->
+                  <div class="datepicker-wrapper">
+                    <div class="calendar-header">
+                      <button class="cal-nav-btn" id="cal-prev-btn" type="button"><i class="fa-solid fa-chevron-left"></i></button>
+                      <h4 id="calendar-month-year">August 2026</h4>
+                      <button class="cal-nav-btn" id="cal-next-btn" type="button"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <div class="calendar-days-grid">
+                      <!-- Week labels -->
+                      <div class="day-label">Mo</div>
+                      <div class="day-label">Tu</div>
+                      <div class="day-label">We</div>
+                      <div class="day-label">Th</div>
+                      <div class="day-label">Fr</div>
+                      <div class="day-label">Sa</div>
+                      <div class="day-label">Su</div>
+                    </div>
+                    <!-- Calendar days loaded dynamically via JS -->
+                    <div class="calendar-days-grid" id="calendar-days-container"></div>
+                  </div>
+                  
+                  <!-- Timeslots -->
+                  <div class="timeslot-wrapper">
+                    <h4 style="color: var(--text-muted); font-size: 14px;">Available Timeslots:</h4>
+                    <div class="timeslot-grid" id="timeslots-container">
+                      <div class="timeslot" data-time="09:00 AM - 12:00 PM">09:00 AM - 12:00 PM</div>
+                      <div class="timeslot" data-time="12:00 PM - 03:00 PM">12:00 PM - 03:00 PM</div>
+                      <div class="timeslot" data-time="03:00 PM - 06:00 PM">03:00 PM - 06:00 PM</div>
+                      <div class="timeslot" data-time="06:00 PM - 09:00 PM">06:00 PM - 09:00 PM</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- STEP 4: Personal Info & Pickup Details -->
+              <div class="booking-step-content" data-step="4">
+                <h3 class="step-title">Confirmation Details</h3>
+                <div class="user-form">
+                  <div class="form-group">
+                    <label for="user-name">Full Name</label>
+                    <input type="text" id="user-name" class="form-input" placeholder="e.g. Suman Sharma" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="user-phone">Phone Number</label>
+                    <input type="tel" id="user-phone" class="form-input" placeholder="e.g. +91 9876543210" pattern="[0-9]{10}" required>
+                  </div>
+                  <div class="form-group full-width">
+                    <label for="user-email">Email Address</label>
+                    <input type="email" id="user-email" class="form-input" placeholder="e.g. suman@gmail.com" required>
+                  </div>
+                  
+                  <div class="pickup-toggle">
+                    <div class="pickup-left">
+                      <h4>Free Doorstep Pick & Drop</h4>
+                      <p>A valet driver will pick up the car from your address.</p>
+                    </div>
+                    <label class="switch">
+                      <input type="checkbox" id="pickup-checkbox">
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+                  
+                  <div class="pickup-address-wrapper" id="address-input-wrapper">
+                    <div class="form-group full-width">
+                      <label for="user-address">Pickup Address</label>
+                      <input type="text" id="user-address" class="form-input" placeholder="e.g. Flat 304, Sector 62, Noida, UP">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Control Nav Buttons -->
+              <div class="booking-nav-btns">
+                <button type="button" class="btn-secondary" id="wizard-prev-btn" style="visibility: hidden;">
+                  <i class="fa-solid fa-arrow-left"></i> Back
+                </button>
+                <button type="button" class="btn-primary" id="wizard-next-btn">
+                  Next <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+              
+            </form>
+          </div>
+          
+          <!-- Sticky Summary Sidebar -->
+          <div class="summary-sidebar">
+            <h3 class="summary-title">Booking Summary</h3>
+            
+            <div class="summary-section">
+              <h4>Vehicle Selection</h4>
+              <div class="car-display">
+                <div class="car-display-icon"><i class="fa-solid fa-car-side"></i></div>
+                <div>
+                  <div class="selected-item-text" id="summary-car-model">No Car Selected</div>
+                  <div class="selected-subtext" id="summary-car-brand">Select brand & model</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="summary-section">
+              <h4>Selected Modules</h4>
+              <div class="summary-services-list" id="summary-services-container">
+                <div style="color: var(--text-muted); font-size: 14px;">No services selected</div>
+              </div>
+            </div>
+            
+            <div class="summary-section">
+              <h4>Schedule Info</h4>
+              <div style="font-size: 14px; font-weight: 500;" id="summary-schedule">
+                <span style="color: var(--text-muted);">Please pick date & time</span>
+              </div>
+            </div>
+            
+            <!-- Real-time Cost Calculator calculations -->
+            <div class="cost-calculator">
+              <div class="calc-row">
+                <span>Subtotal</span>
+                <span class="calc-value" id="calc-subtotal">₹0</span>
+              </div>
+              <div class="calc-row">
+                <span>GST (18%)</span>
+                <span class="calc-value" id="calc-gst">₹0</span>
+              </div>
+              <div class="calc-row">
+                <span>Online Booking Discount (10%)</span>
+                <span class="calc-value" style="color: #2ed573;" id="calc-discount">-₹0</span>
+              </div>
+              <div class="calc-row total">
+                <span>Estimated Total</span>
+                <span class="calc-value" id="calc-total">₹0</span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Indian Cities Reviews -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reviews</span>
+          <h2 class="section-title">What Owners Say</h2>
+          <p class="section-desc">Hear from real vehicle owners across metropolitan cities who serviced their cars with us.</p>
+        </div>
+        
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "My BMW 3-Series alignment was completely off. The diagnostics here pinpointed front right strut issues. I booked alignment and parts replacement. Absolutely flawless and very professional!"
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">RA</div>
+              <div class="reviewer-info">
+                <h4>Rohan Adiga</h4>
+                <p>Bengaluru, BMW Owner</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The foam car spa for my Mahindra Thar is the best I've had. Excellent underbody cleaning and dash conditioning. Best pricing structure with zero dealership fluff."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">SD</div>
+              <div class="reviewer-info">
+                <h4>Sandeep Dhillon</h4>
+                <p>Chandigarh, Thar Owner</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Outstanding OBD diagnostic scans on my Audi Q7. Verified and solved suspension links clicking issues. The transparency of video updates from service bays is top notch."
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar">KM</div>
+              <div class="reviewer-info">
+                <h4>Kabir Mehta</h4>
+                <p>Gurugram, Audi Q7 Owner</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq" style="border-top: 1px solid var(--border-glass);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Got questions about our service modules? Here are some quick answers to clear your doubts.</p>
+        </div>
+        
+        <div class="faq-accordion-wrapper">
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>Which cities are serviced by RevvCare?</h3>
+              <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>We currently operate comprehensive service hubs in Gurugram, Delhi NCR, Mumbai, Pune, Bengaluru, and Chennai. We offer free pick-up and drop-off within a 15km radius of any of our regional hubs.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>How does the AI Diagnostic scan work?</h3>
+              <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>Our smart symptom diagnostic scanner maps engine rattles, brake squeaks, and AC performance degradation to the underlying mechanic components. We use these scans to auto-recommend optimal packages and OES parts replacements instantly.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>Are the replacement parts authentic?</h3>
+              <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>Absolutely. We only use 100% genuine original equipment manufacturer (OEM) and original equipment supplier (OES) catalog parts from leading brands like Bosch, Brembo, Valeo, and catalog OEM spares. Each replacement comes with a warranty label.</p>
+            </div>
+          </div>
+          
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <h3>Can I reschedule my appointment?</h3>
+              <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="faq-answer">
+              <p>Yes, booking changes are 100% free of charge. You can reschedule your timeslot or cancel your appointment directly through the chat assistant or by calling support up to 2 hours before the scheduled pick-up.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col brand">
+        <div class="footer-logo">
+          <span style="color: var(--accent-primary);">Revv</span>Care
+        </div>
+        <p class="footer-desc">
+          Global transparent digital-first vehicle repair and maintenance portal. Dedicated to restoring performance and luxury.
+        </p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#services">General Maintenance</a></li>
+          <li><a href="#services">Denting & Painting</a></li>
+          <li><a href="#services">Car Detailing Spa</a></li>
+          <li><a href="#services">AC Deep Cleaning</a></li>
+          <li><a href="#services">Engine Calibration</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#">About RevvCare</a></li>
+          <li><a href="#">Our Workshop Hubs</a></li>
+          <li><a href="#">OEM Spares Catalog</a></li>
+          <li><a href="#">Partner with Us</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 1800 200 REVV (7388)</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>support@revvcare.in</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>DLF CyberCity, Phase 3, Gurugram, HR - 122002</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 RevvCare Technologies Pvt Ltd. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Success Modal -->
+  <div class="modal" id="booking-success-modal">
+    <div class="modal-content">
+      <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h3>Booking Confirmed!</h3>
+      <p>Thank you! Your appointment has been booked. A service advisor will call you within 15 minutes to coordinate pick-up.</p>
+      
+      <div class="receipt-box">
+        <div class="receipt-row">
+          <span>Booking ID</span>
+          <span style="font-weight: 600;" id="receipt-id">RC-9831-29</span>
+        </div>
+        <div class="receipt-row">
+          <span>Vehicle</span>
+          <span style="font-weight: 600;" id="receipt-vehicle">Tata Nexon</span>
+        </div>
+        <div class="receipt-row">
+          <span>Appointment Date</span>
+          <span style="font-weight: 600;" id="receipt-date">Aug 20, 2026</span>
+        </div>
+        <div class="receipt-row">
+          <span>Timeslot</span>
+          <span style="font-weight: 600;" id="receipt-time">12:00 PM - 03:00 PM</span>
+        </div>
+        <div class="receipt-row total">
+          <span>Amount (Incl. GST)</span>
+          <span id="receipt-total">₹3,418</span>
+        </div>
+      </div>
+      
+      <button class="btn-primary" style="width: 100%; justify-content: center;" id="modal-close-btn">Great, Thank You</button>
+    </div>
+  </div>
+
+  <!-- Floating Live Support Widget -->
+  <div class="help-widget">
+    <div class="help-toggle" id="help-toggle-btn"><i class="fa-solid fa-comments"></i></div>
+    <div class="help-panel" id="help-panel">
+      <div class="help-header">
+        <div class="logo-icon" style="width: 38px; height: 38px; font-size: 16px;"><i class="fa-solid fa-robot"></i></div>
+        <div class="help-header-text">
+          <h4>RevvAssistant</h4>
+          <p>Online | Virtual Advisor</p>
+        </div>
+      </div>
+      <div class="help-body" id="chat-messages">
+        <div class="chat-bubble bot">
+          Hello! I am RevvAssistant. Welcome to RevvCare Global! Need help picking a service package or resolving diagnostic symptoms?
+        </div>
+      </div>
+      <div class="help-footer">
+        <input type="text" class="chat-input" id="chat-input-text" placeholder="Type a message...">
+        <div class="chat-send" id="chat-send-btn"><i class="fa-solid fa-paper-plane"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
